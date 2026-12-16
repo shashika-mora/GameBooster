@@ -1,5 +1,9 @@
 # Collaboration Workspace
 
+Before GitHub work, Codex and Antigravity must read [GitHub safeguards](GITHUB-SAFETY.md). Keep work local until the intended account, destination, permissions and publication scope are confirmed. Prior task requests do not carry forward.
+
+Keep shared notes sanitized. Review release assets, third-party binaries and licenses. Exclude machine identifiers, process inventories, user settings and unredacted diagnostic captures.
+
 This directory contains repository-local operating notes for maintainers and coding agents. It is intentionally small, text-only, and free of credentials, user data, build output, or generated binaries.
 
 ## Working rules
